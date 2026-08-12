@@ -5,19 +5,16 @@ public class addition {
         System.out.print("Enter The Number: ");
         int n = sc.nextInt();
 
+        int sum = 0;
         int i = 1;
-        if((n & 1)==0){
-            System.out.println(" even num");
-
+        while(i <= n){
+            if(i % 2 !=0){
+                sum += i;
+            }
+            i++;
         }
-        else{
-
-        //while(n % 2 != 0){
-            int sum = i + n;
-            System.out.println(sum);
-           // i++;
-       // }
-    }
+        System.out.println("Total Odd NUmber value: "+sum);
+        sc.close();
     }
     
 }
