@@ -7,6 +7,7 @@ public class returns {
         int sum = a + b;
         System.out.println("Total sum = " + sum);
         
+        
     }
     public static int addition(){
         Scanner sc = new Scanner(System.in);

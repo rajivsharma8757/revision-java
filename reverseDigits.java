@@ -6,6 +6,7 @@ class reverseDigits {
         int num = sc.nextInt();
         int result = reverseDigit(num);
         System.out.print("Reverse Number is: " + result);
+        sc.close();
     }
     public static int reverseDigit(int num){
         int reverse = 0;
